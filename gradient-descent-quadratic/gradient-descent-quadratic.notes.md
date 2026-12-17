@@ -1,4 +1,4 @@
-## radient Descent on a 1D Quadratic
+## Gradient Descent on a 1D Quadratic
 ### Step 0: Understand the problem
 
 We have a bowl-shaped function (when `a &gt; 0`):
